@@ -2465,6 +2465,24 @@
     "channel": "hn",
     "query": "MCP server",
     "count": 4
+   },
+   {
+    "date": "2026-11-29T14:02:06.399Z",
+    "channel": "hn",
+    "query": "MCP registry",
+    "count": 0
+   },
+   {
+    "date": "2026-11-29T14:02:06.399Z",
+    "channel": "gn",
+    "query": "MCP server registry",
+    "count": 5
+   },
+   {
+    "date": "2026-11-29T14:02:06.399Z",
+    "channel": "hn",
+    "query": "MCP server",
+    "count": 4
    }
   ],
   "items": [
@@ -3052,6 +3070,15 @@
     "url": "https://lanternpromos.com/",
     "date": "2026-11-27T17:22:17Z",
     "foundAt": "2026-11-28T13:59:40.893Z"
+   },
+   {
+    "line": "trust-delta",
+    "channel": "hn",
+    "query": "MCP server",
+    "title": "AgentTrust KYE – 6 days of probing remote MCP servers (41% > 500ms)",
+    "url": "https://github.com/heroson86462-hsnu/agenttrust-kye",
+    "date": "2026-11-29T09:35:02Z",
+    "foundAt": "2026-11-29T14:02:06.399Z"
    }
   ],
   "alerts": [
@@ -3443,6 +3470,12 @@
     "date": "2026-11-28T13:59:40.893Z",
     "title": "Lantern Promos – An MCP server for checking store discount codes",
     "url": "https://lanternpromos.com/",
+    "channel": "hn"
+   },
+   {
+    "date": "2026-11-29T14:02:06.399Z",
+    "title": "AgentTrust KYE – 6 days of probing remote MCP servers (41% > 500ms)",
+    "url": "https://github.com/heroson86462-hsnu/agenttrust-kye",
     "channel": "hn"
    }
   ]

@@ -1331,7 +1331,25 @@
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOXzNzVjgxcGstc1NDQmhEakRRdWVreHZqYzhhNU9zc2hPMDMzMXNYdmtoTzFNd3ZSSE9HdjQ1YVBCOUszRFpGM1E3dFZwRElNNWxnb3VEVllKc0RMZEpuUm1YMlFOZXhrVGNrajJHVTdxdUhOWVg1clpXNUZwVDZiQlNDZGZYVGdGcVgzblNVMVBPbk1HMUtoVVFiMnZaOHk1aEd1Vm5zWmFwNmZwb2xsZ0x5WTNlZHBDQk9mNDh3Vzc?oc=5",
    "type": "noise",
    "action": "只记录"
+  },
+  {
+   "date": "2026-11-29T14:02:23.213Z",
+   "line": "trust-delta",
+   "channel": "hn",
+   "title": "AgentTrust KYE – 6 days of probing remote MCP servers (41% > 500ms)",
+   "url": "https://github.com/heroson86462-hsnu/agenttrust-kye",
+   "type": "noise",
+   "action": "只记录"
+  },
+  {
+   "date": "2026-11-29T14:02:23.213Z",
+   "line": "triggers",
+   "channel": "gn",
+   "title": "Grange Insurance cuts commercial quoting time in half for agents - Insurance Business",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOU5wOWVXLXpHZ2t1N2FfQ0JnLU0zMmtmRjhwaUV1cFdtX0drQnBibk9jc19Sa2p4N3R4cHN1Q0ozWktiMEFnUHRJenFqUXJTQTdWQWRoYmRSQXBnWlVBdlZCa21vckRVRXM1d3BQZEtsN1otb1hXMDZMd1YyU2dLckFGU3FWU0dmWFA0bktEY1RnMDNMRTFabThsUGg0Ulpmb1BFT1NEQndfeUpMckR6UEg4WjJ6b1BvTGwyWDZrc002bWtyMWNHRWp1Wjc?oc=5",
+   "type": "noise",
+   "action": "只记录"
   }
  ],
- "updated": "2026-11-28T13:59:50.402Z"
+ "updated": "2026-11-29T14:02:23.213Z"
 }

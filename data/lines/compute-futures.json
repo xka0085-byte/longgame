@@ -1112,6 +1112,24 @@
     "channel": "hn",
     "query": "compute futures",
     "count": 0
+   },
+   {
+    "date": "2026-11-29T14:02:18.677Z",
+    "channel": "fr",
+    "query": "compute derivatives",
+    "count": 0
+   },
+   {
+    "date": "2026-11-29T14:02:18.677Z",
+    "channel": "gn",
+    "query": "compute futures exchange",
+    "count": 5
+   },
+   {
+    "date": "2026-11-29T14:02:18.677Z",
+    "channel": "hn",
+    "query": "compute futures",
+    "count": 0
    }
   ],
   "items": [

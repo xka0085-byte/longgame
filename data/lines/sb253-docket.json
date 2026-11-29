@@ -2073,6 +2073,24 @@
     "channel": "hn",
     "query": "SB 253 climate",
     "count": 0
+   },
+   {
+    "date": "2026-11-29T14:02:03.325Z",
+    "channel": "gn",
+    "query": "California SB 253 climate disclosure",
+    "count": 5
+   },
+   {
+    "date": "2026-11-29T14:02:03.325Z",
+    "channel": "gn",
+    "query": "SB 261 climate risk California",
+    "error": "Error: HTTP 429"
+   },
+   {
+    "date": "2026-11-29T14:02:03.325Z",
+    "channel": "hn",
+    "query": "SB 253 climate",
+    "count": 0
    }
   ],
   "items": [
