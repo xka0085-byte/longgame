@@ -827,6 +827,24 @@
     "channel": "hn",
     "query": "state AI law",
     "count": 1
+   },
+   {
+    "date": "2026-11-30T16:43:31.664Z",
+    "channel": "gn",
+    "query": "state AI law enforcement",
+    "count": 5
+   },
+   {
+    "date": "2026-11-30T16:43:31.664Z",
+    "channel": "gn",
+    "query": "Colorado AI Act",
+    "count": 5
+   },
+   {
+    "date": "2026-11-30T16:43:31.664Z",
+    "channel": "hn",
+    "query": "state AI law",
+    "count": 2
    }
   ],
   "items": [

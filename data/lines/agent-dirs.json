@@ -963,6 +963,24 @@
     "channel": "gn",
     "query": "web bot auth agent identity",
     "error": "Error: HTTP 429"
+   },
+   {
+    "date": "2026-11-30T16:43:22.726Z",
+    "channel": "hn",
+    "query": "web bot auth",
+    "count": 3
+   },
+   {
+    "date": "2026-11-30T16:43:22.726Z",
+    "channel": "gn",
+    "query": "agent payments protocol",
+    "count": 5
+   },
+   {
+    "date": "2026-11-30T16:43:22.726Z",
+    "channel": "gn",
+    "query": "web bot auth agent identity",
+    "count": 5
    }
   ],
   "items": [

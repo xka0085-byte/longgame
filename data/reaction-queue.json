@@ -1349,7 +1349,25 @@
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOU5wOWVXLXpHZ2t1N2FfQ0JnLU0zMmtmRjhwaUV1cFdtX0drQnBibk9jc19Sa2p4N3R4cHN1Q0ozWktiMEFnUHRJenFqUXJTQTdWQWRoYmRSQXBnWlVBdlZCa21vckRVRXM1d3BQZEtsN1otb1hXMDZMd1YyU2dLckFGU3FWU0dmWFA0bktEY1RnMDNMRTFabThsUGg0Ulpmb1BFT1NEQndfeUpMckR6UEg4WjJ6b1BvTGwyWDZrc002bWtyMWNHRWp1Wjc?oc=5",
    "type": "noise",
    "action": "只记录"
+  },
+  {
+   "date": "2026-11-30T16:43:34.236Z",
+   "line": "trust-delta",
+   "channel": "hn",
+   "title": "Show HN: Rankings of MCP servers and agent plugins from what developers say",
+   "url": "https://superintelligence-plugins.com/",
+   "type": "noise",
+   "action": "只记录"
+  },
+  {
+   "date": "2026-11-30T16:43:34.236Z",
+   "line": "trust-delta",
+   "channel": "hn",
+   "title": "Connecting NotebookLM to Claude with Google's Official MCP Server",
+   "url": "https://www.nlmtools.com/blog/connect-notebooklm-to-claude",
+   "type": "noise",
+   "action": "只记录"
   }
  ],
- "updated": "2026-11-29T14:02:23.213Z"
+ "updated": "2026-11-30T16:43:34.236Z"
 }

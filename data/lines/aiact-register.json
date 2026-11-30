@@ -895,6 +895,24 @@
     "channel": "hn",
     "query": "AI Act register",
     "count": 1
+   },
+   {
+    "date": "2026-11-30T16:43:25.488Z",
+    "channel": "gn",
+    "query": "EU AI Act high-risk register",
+    "count": 5
+   },
+   {
+    "date": "2026-11-30T16:43:25.488Z",
+    "channel": "gn",
+    "query": "AI Act Article 71 database",
+    "count": 5
+   },
+   {
+    "date": "2026-11-30T16:43:25.488Z",
+    "channel": "hn",
+    "query": "AI Act register",
+    "count": 0
    }
   ],
   "items": [],
