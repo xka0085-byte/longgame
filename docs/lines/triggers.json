@@ -1,17 +1,17 @@
 {
   "id": "triggers",
   "title": "守候清单 B/C 全部升级触发器",
-  "as_of": "2026-11-23",
+  "as_of": "2026-11-30",
   "url": "https://xka0085-byte.github.io/longgame/lines/triggers.html",
   "data_url": "https://raw.githubusercontent.com/xka0085-byte/longgame/master/data/lines/triggers.json",
-  "citation": "longgame triggers（2026-11-23）：本期无新增可分享数字（QUARANTINED：data-source-unavailable）",
+  "citation": "longgame triggers（2026-11-30）：本期无新增可分享数字（QUARANTINED：data-source-unavailable）",
   "scalar": null,
   "citable": false,
   "publication_status": "QUARANTINED",
   "assurance_level": 2,
   "contract_version": 1,
-  "raw_sha256": "943638afad402d9c0cce1106b8ed80bb15340dfb12b0ebd066b28e2d6bc1f003",
-  "generated_at": "2026-11-23T12:08:47.949Z",
+  "raw_sha256": "c42aaa0d0e3b24814b0c6852d660fd962d9cc292fb002086ed759c07a9a74f9d",
+  "generated_at": "2026-11-30T13:19:21.623Z",
   "reproduce": "node scripts/verify-data.mjs  # 校验 data/lines/triggers.json 自洽",
   "license": "数据来自公开政府与监管页面；引用请保留 as_of 与 url"
 }

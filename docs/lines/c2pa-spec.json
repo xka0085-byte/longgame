@@ -1,17 +1,17 @@
 {
   "id": "c2pa-spec",
   "title": "EU AI Act Art 50 水印互操作 2027-02-02 生效前采纳窗口",
-  "as_of": "2026-11-23",
+  "as_of": "2026-11-30",
   "url": "https://xka0085-byte.github.io/longgame/lines/c2pa-spec.html",
   "data_url": "https://raw.githubusercontent.com/xka0085-byte/longgame/master/data/lines/c2pa-spec.json",
-  "citation": "longgame c2pa-spec（2026-11-23）：本期无新增可分享数字（PUBLISHED）",
+  "citation": "longgame c2pa-spec（2026-11-30）：本期无新增可分享数字（PUBLISHED）",
   "scalar": null,
   "citable": false,
   "publication_status": "PUBLISHED",
   "assurance_level": 2,
   "contract_version": 1,
-  "raw_sha256": "e9b897d943f86612e174a0b03fd23c7f8b078967588a34c08ec5b6f6fc8631a9",
-  "generated_at": "2026-11-23T12:08:47.949Z",
+  "raw_sha256": "ba7db51968c30166d3b4fce596ebdc52909522c409089b3a1745dc90a870e35b",
+  "generated_at": "2026-11-30T13:19:21.623Z",
   "reproduce": "node scripts/verify-data.mjs  # 校验 data/lines/c2pa-spec.json 自洽",
   "license": "数据来自公开政府与监管页面；引用请保留 as_of 与 url"
 }

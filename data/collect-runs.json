@@ -1,8 +1,8 @@
 {
-  "at": "2026-11-29T14:02:23.170Z",
-  "today": "2026-11-29",
-  "mode": "radar",
-  "attempted": 11,
+  "at": "2026-11-30T13:19:21.067Z",
+  "today": "2026-11-30",
+  "mode": "collect-weekly",
+  "attempted": 7,
   "failures": 0,
   "failed_lines": [],
   "stale_lines": [],

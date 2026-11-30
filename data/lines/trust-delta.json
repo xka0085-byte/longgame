@@ -1126,6 +1126,164 @@
     "flappingBasis": "与 2026-11-16 的抽样（20 条）比对，为非全量下界",
     "status": "ok",
     "ok": true
+   },
+   {
+    "date": "2026-11-30T13:19:17.174Z",
+    "scanDate": "2026-11-30",
+    "generatedAt": "2026-11-30T12:04:02.737Z",
+    "feedVersion": 1,
+    "baseline": false,
+    "comparedAgainst": "2026-11-23",
+    "comparedAgainstComplete": true,
+    "comparedAgainstCoverage": 35327,
+    "comparisonKind": "cross-week",
+    "weekOf": "2026-W49",
+    "comparedAgainstWeek": "2026-W48",
+    "daysSinceBaseline": 7,
+    "refreshOnly": false,
+    "baselineEligible": true,
+    "summary": {
+     "serversThisWeek": 35327,
+     "added": 0,
+     "addedUncomparable": 0,
+     "removed": 0,
+     "statusChanged": 521
+    },
+    "samples": {
+     "added": [],
+     "removed": [],
+     "statusChanged": [
+      {
+       "name": "agency.ottobot/licensed-house-painters",
+       "url": "https://house-painters.ottobot.agency/mcp",
+       "from": "AUTH_GATED",
+       "to": "UNKNOWN"
+      },
+      {
+       "name": "ai.agothe.mcp-chatgpt/agent-contract-preflight",
+       "url": "https://mcp-chatgpt.agothe.ai/mcp",
+       "from": "UNKNOWN",
+       "to": "AUTH_GATED"
+      },
+      {
+       "name": "ai.askline/askline",
+       "url": "https://askline.ai/mcp",
+       "from": "UNKNOWN",
+       "to": "AUTH_GATED"
+      },
+      {
+       "name": "ai.athaus/immobiliensuche",
+       "url": "https://suche.mcp.athaus.ai/mcp",
+       "from": "AUTH_GATED",
+       "to": "UNKNOWN"
+      },
+      {
+       "name": "ai.athaus/makler",
+       "url": "https://anbieter.mcp.athaus.ai/mcp",
+       "from": "AUTH_GATED",
+       "to": "UNKNOWN"
+      },
+      {
+       "name": "ai.deepscout/deepscout",
+       "url": "https://mcp.deepscout.ai/mcp",
+       "from": "AUTH_GATED",
+       "to": "PASS"
+      },
+      {
+       "name": "ai.docuguru/docuguru",
+       "url": "https://mcp.docuguru.ai/mcp",
+       "from": "UNKNOWN",
+       "to": "AUTH_GATED"
+      },
+      {
+       "name": "ai.gemus/gemus",
+       "url": "https://gemus.ai/api/mcp",
+       "from": "UNKNOWN",
+       "to": "AUTH_GATED"
+      },
+      {
+       "name": "ai.gensprite/gensprite",
+       "url": "https://api.gensprite.ai/mcp",
+       "from": "AUTH_GATED",
+       "to": "UNKNOWN"
+      },
+      {
+       "name": "ai.ladderflow/mcp",
+       "url": "https://mcp.ladderflow.ai/mcp",
+       "from": "AUTH_GATED",
+       "to": "UNKNOWN"
+      },
+      {
+       "name": "ai.matih/mcp",
+       "url": "https://mcp.matih.ai/api/v1/mcp",
+       "from": "AUTH_GATED",
+       "to": "UNKNOWN"
+      },
+      {
+       "name": "ai.multinex/memq",
+       "url": "https://mcp.multinex.ai/mcp/v1",
+       "from": "AUTH_GATED",
+       "to": "UNKNOWN"
+      },
+      {
+       "name": "ai.naturali/naturali",
+       "url": "https://api.naturali.ai/mcp",
+       "from": "AUTH_GATED",
+       "to": "UNKNOWN"
+      },
+      {
+       "name": "ai.olhary/olhary",
+       "url": "https://api.olhary.ai/mcp",
+       "from": "AUTH_GATED",
+       "to": "PASS"
+      },
+      {
+       "name": "ai.petraport/agent-commerce",
+       "url": "https://petraport.ai/api/agent-commerce/v1/mcp",
+       "from": "AUTH_GATED",
+       "to": "PASS"
+      },
+      {
+       "name": "ai.qualityclouds/norma",
+       "url": "https://api.qualityclouds.ai/mcp",
+       "from": "AUTH_GATED",
+       "to": "PASS"
+      },
+      {
+       "name": "ai.ragjur/mcp",
+       "url": "https://mcp.ragjur.ai/mcp",
+       "from": "AUTH_GATED",
+       "to": "UNKNOWN"
+      },
+      {
+       "name": "ai.sancera/sancera",
+       "url": "https://mcp.sancera.ai/public/mcp",
+       "from": "AUTH_GATED",
+       "to": "UNKNOWN"
+      },
+      {
+       "name": "ai.seocrawl/mcp",
+       "url": "https://mcp.seocrawl.ai",
+       "from": "AUTH_GATED",
+       "to": "PASS"
+      },
+      {
+       "name": "ai.soundberry/soundberry",
+       "url": "https://soundberry.ai/api/mcp",
+       "from": "AUTH_GATED",
+       "to": "PASS"
+      }
+     ]
+    },
+    "direction": {
+     "toPass": 192,
+     "fromPass": 216,
+     "unknownStatusInvolved": 0
+    },
+    "flapping": 1,
+    "flappingBasis": "与 2026-11-23 的抽样（20 条）比对，为非全量下界",
+    "status": "ok",
+    "ok": true
    }
   ],
   "events": [
@@ -1973,6 +2131,175 @@
      "ag.hood/name-service",
      "ai.astrofabric/mcp",
      "ai.norg/express"
+    ],
+    "basis": "sample-only"
+   },
+   {
+    "date": "2026-11-30T13:19:17.174Z",
+    "type": "endpoint-downgraded",
+    "name": "ai.stackrates/vps-prices",
+    "url": "https://stackrates.ai/mcp",
+    "from": "PASS",
+    "to": "AUTH_GATED"
+   },
+   {
+    "date": "2026-11-30T13:19:17.174Z",
+    "type": "endpoint-downgraded",
+    "name": "ai.usepromise/promise",
+    "url": "https://mcp.usepromise.ai/mcp",
+    "from": "PASS",
+    "to": "UNKNOWN"
+   },
+   {
+    "date": "2026-11-30T13:19:17.174Z",
+    "type": "endpoint-downgraded",
+    "name": "ai.xfix/xfix",
+    "url": "https://mcp.xfix.ai/mcp",
+    "from": "PASS",
+    "to": "UNKNOWN"
+   },
+   {
+    "date": "2026-11-30T13:19:17.174Z",
+    "type": "endpoint-downgraded",
+    "name": "app.eurocomply/compliance",
+    "url": "https://eurocomply.app/api/mcp",
+    "from": "PASS",
+    "to": "UNKNOWN"
+   },
+   {
+    "date": "2026-11-30T13:19:17.174Z",
+    "type": "endpoint-downgraded",
+    "name": "app.finfam/calculators",
+    "url": "https://ff-api.finfam.app/mcp/mcp",
+    "from": "PASS",
+    "to": "UNKNOWN"
+   },
+   {
+    "date": "2026-11-30T13:19:17.174Z",
+    "type": "endpoint-downgraded",
+    "name": "app.ip/ipinfo",
+    "url": "https://ip.app/mcp",
+    "from": "PASS",
+    "to": "UNKNOWN"
+   },
+   {
+    "date": "2026-11-30T13:19:17.174Z",
+    "type": "endpoint-downgraded",
+    "name": "app.ncha/encha",
+    "url": "https://ncha.app/mcp",
+    "from": "PASS",
+    "to": "UNKNOWN"
+   },
+   {
+    "date": "2026-11-30T13:19:17.174Z",
+    "type": "endpoint-downgraded",
+    "name": "app.netlify.agent-rescue-desk/production-triage",
+    "url": "https://agent-rescue-desk.netlify.app/mcp",
+    "from": "PASS",
+    "to": "UNKNOWN"
+   },
+   {
+    "date": "2026-11-30T13:19:17.174Z",
+    "type": "endpoint-downgraded",
+    "name": "app.octotrip/flights",
+    "url": "https://mcp.octotrip.app/flights/mcp",
+    "from": "PASS",
+    "to": "UNKNOWN"
+   },
+   {
+    "date": "2026-11-30T13:19:17.174Z",
+    "type": "endpoint-downgraded",
+    "name": "app.run.us-central1.agent-market-826727841930/agent-market",
+    "url": "https://agent-market-826727841930.us-central1.run.app/mcp",
+    "from": "PASS",
+    "to": "UNKNOWN"
+   },
+   {
+    "date": "2026-11-30T13:19:17.174Z",
+    "type": "endpoint-upgraded",
+    "name": "ai.deepscout/deepscout",
+    "url": "https://mcp.deepscout.ai/mcp",
+    "from": "AUTH_GATED",
+    "to": "PASS"
+   },
+   {
+    "date": "2026-11-30T13:19:17.174Z",
+    "type": "endpoint-upgraded",
+    "name": "ai.olhary/olhary",
+    "url": "https://api.olhary.ai/mcp",
+    "from": "AUTH_GATED",
+    "to": "PASS"
+   },
+   {
+    "date": "2026-11-30T13:19:17.174Z",
+    "type": "endpoint-upgraded",
+    "name": "ai.petraport/agent-commerce",
+    "url": "https://petraport.ai/api/agent-commerce/v1/mcp",
+    "from": "AUTH_GATED",
+    "to": "PASS"
+   },
+   {
+    "date": "2026-11-30T13:19:17.174Z",
+    "type": "endpoint-upgraded",
+    "name": "ai.qualityclouds/norma",
+    "url": "https://api.qualityclouds.ai/mcp",
+    "from": "AUTH_GATED",
+    "to": "PASS"
+   },
+   {
+    "date": "2026-11-30T13:19:17.174Z",
+    "type": "endpoint-upgraded",
+    "name": "ai.seocrawl/mcp",
+    "url": "https://mcp.seocrawl.ai",
+    "from": "AUTH_GATED",
+    "to": "PASS"
+   },
+   {
+    "date": "2026-11-30T13:19:17.174Z",
+    "type": "endpoint-upgraded",
+    "name": "ai.soundberry/soundberry",
+    "url": "https://soundberry.ai/api/mcp",
+    "from": "AUTH_GATED",
+    "to": "PASS"
+   },
+   {
+    "date": "2026-11-30T13:19:17.174Z",
+    "type": "endpoint-upgraded",
+    "name": "ai.vocallab/vocallab",
+    "url": "https://mcp.vocallab.ai/mcp",
+    "from": "AUTH_GATED",
+    "to": "PASS"
+   },
+   {
+    "date": "2026-11-30T13:19:17.174Z",
+    "type": "endpoint-upgraded",
+    "name": "app.clearpolicy/clearpolicy",
+    "url": "https://api.clearpolicy.app/mcp",
+    "from": "AUTH_GATED",
+    "to": "PASS"
+   },
+   {
+    "date": "2026-11-30T13:19:17.174Z",
+    "type": "endpoint-upgraded",
+    "name": "app.colding/colding",
+    "url": "https://api.colding.app/mcp",
+    "from": "AUTH_GATED",
+    "to": "PASS"
+   },
+   {
+    "date": "2026-11-30T13:19:17.174Z",
+    "type": "endpoint-upgraded",
+    "name": "app.featury/featury",
+    "url": "https://api.featury.app/mcp",
+    "from": "AUTH_GATED",
+    "to": "PASS"
+   },
+   {
+    "date": "2026-11-30T13:19:17.174Z",
+    "type": "status-flapping",
+    "count": 1,
+    "sample": [
+     "ai.gemus/gemus"
     ],
     "basis": "sample-only"
    }

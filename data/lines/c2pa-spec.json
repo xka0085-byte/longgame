@@ -128,6 +128,21 @@
      }
     ],
     "ok": true
+   },
+   {
+    "date": "2026-11-30T13:19:19.906Z",
+    "pages": [
+     {
+      "id": "c2pa-specs",
+      "status": 200,
+      "bytes": 13228,
+      "sig": "13227:PCFET0NUWVBFIGh0bWw+",
+      "changed": false,
+      "keywordHit": true,
+      "unavailable": false
+     }
+    ],
+    "ok": true
    }
   ],
   "events": [

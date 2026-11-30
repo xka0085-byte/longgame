@@ -14,8 +14,8 @@
   "publication_status": "PUBLISHED",
   "assurance_level": 2,
   "contract_version": 1,
-  "raw_sha256": "8a4da0cba580279463cc75ea6510362493e3681d7ade8e107df8962cff42ea6c",
-  "generated_at": "2026-11-23T12:08:47.949Z",
+  "raw_sha256": "f3603b7e57b2e3bee6d7145411a9e984ab1edafb670c11a4687499d75478c5c4",
+  "generated_at": "2026-11-30T13:19:21.623Z",
   "reproduce": "node scripts/verify-data.mjs  # 校验 data/lines/formd-sweep.json 自洽",
   "license": "数据来自公开政府与监管页面；引用请保留 as_of 与 url"
 }
