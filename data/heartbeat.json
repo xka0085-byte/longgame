@@ -1,14 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-11-01T15:22:56.146Z",
-      "trigger": "schedule",
-      "overall": "ok",
-      "critical": 0,
-      "warn": 0,
-      "healed": []
-    },
-    {
       "at": "2026-11-01T18:48:43.588Z",
       "trigger": "schedule",
       "overall": "ok",
@@ -477,6 +469,14 @@
       "trigger": "schedule",
       "overall": "degraded",
       "critical": 0,
+      "warn": 1,
+      "healed": []
+    },
+    {
+      "at": "2026-12-01T18:32:04.976Z",
+      "trigger": "schedule",
+      "overall": "critical",
+      "critical": 1,
       "warn": 1,
       "healed": []
     }
