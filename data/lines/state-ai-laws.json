@@ -845,6 +845,24 @@
     "channel": "hn",
     "query": "state AI law",
     "count": 2
+   },
+   {
+    "date": "2026-12-01T23:39:00.238Z",
+    "channel": "gn",
+    "query": "state AI law enforcement",
+    "count": 5
+   },
+   {
+    "date": "2026-12-01T23:39:00.238Z",
+    "channel": "gn",
+    "query": "Colorado AI Act",
+    "count": 5
+   },
+   {
+    "date": "2026-12-01T23:39:00.238Z",
+    "channel": "hn",
+    "query": "state AI law",
+    "count": 5
    }
   ],
   "items": [
@@ -937,6 +955,24 @@
     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRXRrUDFFUHEzb2hOU3Fpa1NYTmJMcXNvUFhNSVQ4YVlCRjh2bnpydE45Nk5PRDNaVUVCOGM2VXg2VUg2UnJYV1RtNmROd2lLdWxqS1BBeUcwaHY0a1Zpamk5a0FnMHJESVFqTnhXa3Axdm4tZC1rcm9IY2E4RkZZemNjN3dnMWoxeldCWnBKVmhvTUVuTmR6MXRYdlBIRl9INmNCV3hHbU9JUlAyWWVQMGptYU1lRGktaDlkZHVZbmhzblNfcGVqODNmd3ZNM0pBZFE?oc=5",
     "date": "Sun, 22 Nov 2026 01:50:26 GMT",
     "foundAt": "2026-11-23T15:48:56.446Z"
+   },
+   {
+    "line": "state-ai-laws",
+    "channel": "gn",
+    "query": "state AI law enforcement",
+    "title": "Law enforcement's use of AI debated at state Assembly hearing - Times Union",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ2dVNEI5VUxFUHZldDZ4cnBTcmcxU2dFZkE1a1Q0VFgyMFlvcXFPY2wyRkVBbnItS1A2NHNXdG43WTE5VkNHbjVtbDloNVhZTTBxOFpqYk5GSXZlNmZYYVh4NG1wT3p6Zk9ERERlN1B5eFlNbnF1Ykp3ZU5EVS1vbWt0QUZsWlZwM2JKaDhTZG4ySk9ROExJQTBHZDNVZlpsM09pUnppbw?oc=5",
+    "date": "Mon, 30 Nov 2026 22:17:05 GMT",
+    "foundAt": "2026-12-01T23:39:00.238Z"
+   },
+   {
+    "line": "state-ai-laws",
+    "channel": "gn",
+    "query": "state AI law enforcement",
+    "title": "Law enforcement's use of AI debated at state Assembly hearing - Auburn Citizen",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ1dfdXpHSERjRlhPM2lGUmpLazNxT0VVT2plSnJKbVJIdXluM2I3RWFXYkoyZ3dPdXdabmFFLVpMVHFvNGhRMkNqWU9PcG85dm5pVVg3Vzd2dnNteEFqSzBsaFQwa3BEVW9QdWFWY2czbTIxTWh2ZGlTNEhGdDFYWGI3R1JKVTV3RlgyLTZybUdBZUdVUlE?oc=5",
+    "date": "Tue, 01 Dec 2026 15:30:00 GMT",
+    "foundAt": "2026-12-01T23:39:00.238Z"
    }
   ],
   "alerts": [
@@ -998,6 +1034,18 @@
     "date": "2026-11-23T15:48:56.446Z",
     "title": "X.AI sues, DOJ intervenes, enforcement of Colorado’s AI Act suspended | United States | Global law firm - Norton Rose Fulbright",
     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRXRrUDFFUHEzb2hOU3Fpa1NYTmJMcXNvUFhNSVQ4YVlCRjh2bnpydE45Nk5PRDNaVUVCOGM2VXg2VUg2UnJYV1RtNmROd2lLdWxqS1BBeUcwaHY0a1Zpamk5a0FnMHJESVFqTnhXa3Axdm4tZC1rcm9IY2E4RkZZemNjN3dnMWoxeldCWnBKVmhvTUVuTmR6MXRYdlBIRl9INmNCV3hHbU9JUlAyWWVQMGptYU1lRGktaDlkZHVZbmhzblNfcGVqODNmd3ZNM0pBZFE?oc=5",
+    "channel": "gn"
+   },
+   {
+    "date": "2026-12-01T23:39:00.238Z",
+    "title": "Law enforcement's use of AI debated at state Assembly hearing - Times Union",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ2dVNEI5VUxFUHZldDZ4cnBTcmcxU2dFZkE1a1Q0VFgyMFlvcXFPY2wyRkVBbnItS1A2NHNXdG43WTE5VkNHbjVtbDloNVhZTTBxOFpqYk5GSXZlNmZYYVh4NG1wT3p6Zk9ERERlN1B5eFlNbnF1Ykp3ZU5EVS1vbWt0QUZsWlZwM2JKaDhTZG4ySk9ROExJQTBHZDNVZlpsM09pUnppbw?oc=5",
+    "channel": "gn"
+   },
+   {
+    "date": "2026-12-01T23:39:00.238Z",
+    "title": "Law enforcement's use of AI debated at state Assembly hearing - Auburn Citizen",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ1dfdXpHSERjRlhPM2lGUmpLazNxT0VVT2plSnJKbVJIdXluM2I3RWFXYkoyZ3dPdXdabmFFLVpMVHFvNGhRMkNqWU9PcG85dm5pVVg3Vzd2dnNteEFqSzBsaFQwa3BEVW9QdWFWY2czbTIxTWh2ZGlTNEhGdDFYWGI3R1JKVTV3RlgyLTZybUdBZUdVUlE?oc=5",
     "channel": "gn"
    }
   ]

@@ -1367,7 +1367,61 @@
    "url": "https://www.nlmtools.com/blog/connect-notebooklm-to-claude",
    "type": "noise",
    "action": "只记录"
+  },
+  {
+   "date": "2026-12-01T23:39:04.793Z",
+   "line": "trust-delta",
+   "channel": "hn",
+   "title": "What it took to get an MCP server into the ChatGPT and Claude directories",
+   "url": "https://getadloop.com/mcp-directory-submission",
+   "type": "noise",
+   "action": "只记录"
+  },
+  {
+   "date": "2026-12-01T23:39:04.793Z",
+   "line": "trust-delta",
+   "channel": "hn",
+   "title": "Show HN: CloudSwap, an MCP server that finds the cheapest cloud for a job",
+   "url": "https://cloudswap.ai/",
+   "type": "noise",
+   "action": "只记录"
+  },
+  {
+   "date": "2026-12-01T23:39:04.793Z",
+   "line": "trust-delta",
+   "channel": "hn",
+   "title": "Of 10 verified MCP server vulns, 3 were \"read-only\" modes the code didn't keep",
+   "url": "https://github.com/bot2botlabs/mcp-ship-check/blob/main/docs/shelf-watch-4.md",
+   "type": "noise",
+   "action": "只记录"
+  },
+  {
+   "date": "2026-12-01T23:39:04.793Z",
+   "line": "compute-futures",
+   "channel": "gn",
+   "title": "A trader just placed a $11K bet on a GPU compute futures contract trading on a US exchange by March 31, 2027 - Quiver Quantitative",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRXExZGdZLVVWb3NMVFlZb2c4QVNsZi1wV2NNcE85bHhxT2xSQVNnS0trRUcwZm5tUTQzR3FJOFlSeXA0UjFBdklyWkUxSlRTS2M0azU5bHlxaGVPX19wbDF2VEN5SXhZdmhUSjRLbWhNTTNKMHhwMENIcEphSHNXSjhUQlhERUllYTQyWTVYMHdjbld6NnZOOHJLS2JiVXVIQjRES0ZqSlhqaWZ2ZkxHVlkzY3lkRlZHVFhWdkRFLXhYdHZjb3lSd3Q1LXNKM2xoS0hKY09vcXlDLVpHRFE?oc=5",
+   "type": "noise",
+   "action": "只记录"
+  },
+  {
+   "date": "2026-12-01T23:39:04.793Z",
+   "line": "state-ai-laws",
+   "channel": "gn",
+   "title": "Law enforcement's use of AI debated at state Assembly hearing - Times Union",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ2dVNEI5VUxFUHZldDZ4cnBTcmcxU2dFZkE1a1Q0VFgyMFlvcXFPY2wyRkVBbnItS1A2NHNXdG43WTE5VkNHbjVtbDloNVhZTTBxOFpqYk5GSXZlNmZYYVh4NG1wT3p6Zk9ERERlN1B5eFlNbnF1Ykp3ZU5EVS1vbWt0QUZsWlZwM2JKaDhTZG4ySk9ROExJQTBHZDNVZlpsM09pUnppbw?oc=5",
+   "type": "rule",
+   "action": "更新该线参数，必要时出解读"
+  },
+  {
+   "date": "2026-12-01T23:39:04.793Z",
+   "line": "state-ai-laws",
+   "channel": "gn",
+   "title": "Law enforcement's use of AI debated at state Assembly hearing - Auburn Citizen",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ1dfdXpHSERjRlhPM2lGUmpLazNxT0VVT2plSnJKbVJIdXluM2I3RWFXYkoyZ3dPdXdabmFFLVpMVHFvNGhRMkNqWU9PcG85dm5pVVg3Vzd2dnNteEFqSzBsaFQwa3BEVW9QdWFWY2czbTIxTWh2ZGlTNEhGdDFYWGI3R1JKVTV3RlgyLTZybUdBZUdVUlE?oc=5",
+   "type": "rule",
+   "action": "更新该线参数，必要时出解读"
   }
  ],
- "updated": "2026-11-30T16:43:34.236Z"
+ "updated": "2026-12-01T23:39:04.793Z"
 }

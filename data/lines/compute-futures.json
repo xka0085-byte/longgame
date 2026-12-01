@@ -1191,6 +1191,24 @@
     "channel": "hn",
     "query": "compute futures",
     "count": 1
+   },
+   {
+    "date": "2026-12-01T23:38:57.543Z",
+    "channel": "fr",
+    "query": "compute derivatives",
+    "count": 0
+   },
+   {
+    "date": "2026-12-01T23:38:57.543Z",
+    "channel": "gn",
+    "query": "compute futures exchange",
+    "count": 5
+   },
+   {
+    "date": "2026-12-01T23:38:57.543Z",
+    "channel": "hn",
+    "query": "compute futures",
+    "count": 3
    }
   ],
   "items": [
@@ -1202,6 +1220,15 @@
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSGkwVkF2MHNDT2R4MUxOYmlzcDEtZzhqcVEtdzVPV3dZbkFFRDgxM3hZcWxBMnZxX0paVC14SDVYYXZjUHduLWJJUjdrY2xnQWN2M3k0WGF4OEtJbXk5anJHRm9kdVdRQjdwWnNtdEMzS2JqNjZGN3dMQk11X1BEQXV5YXg4RW1yZTI1RHhXYUYwNHZvaGp2S2ZKYUNKdndOb3VoaU8xZnA4RzJwZWZR?oc=5",
     "date": "Thu, 03 Sep 2026 07:00:00 GMT",
     "foundAt": "2026-11-12T13:38:32.889Z"
+   },
+   {
+    "line": "compute-futures",
+    "channel": "gn",
+    "query": "compute futures exchange",
+    "title": "A trader just placed a $11K bet on a GPU compute futures contract trading on a US exchange by March 31, 2027 - Quiver Quantitative",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRXExZGdZLVVWb3NMVFlZb2c4QVNsZi1wV2NNcE85bHhxT2xSQVNnS0trRUcwZm5tUTQzR3FJOFlSeXA0UjFBdklyWkUxSlRTS2M0azU5bHlxaGVPX19wbDF2VEN5SXhZdmhUSjRLbWhNTTNKMHhwMENIcEphSHNXSjhUQlhERUllYTQyWTVYMHdjbld6NnZOOHJLS2JiVXVIQjRES0ZqSlhqaWZ2ZkxHVlkzY3lkRlZHVFhWdkRFLXhYdHZjb3lSd3Q1LXNKM2xoS0hKY09vcXlDLVpHRFE?oc=5",
+    "date": "Tue, 01 Dec 2026 16:00:00 GMT",
+    "foundAt": "2026-12-01T23:38:57.543Z"
    }
   ],
   "alerts": [
@@ -1209,6 +1236,12 @@
     "date": "2026-11-12T13:38:32.889Z",
     "title": "Nodal Exchange Planning AI Compute Futures to Rival CME, ICE - Bloomberg.com",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSGkwVkF2MHNDT2R4MUxOYmlzcDEtZzhqcVEtdzVPV3dZbkFFRDgxM3hZcWxBMnZxX0paVC14SDVYYXZjUHduLWJJUjdrY2xnQWN2M3k0WGF4OEtJbXk5anJHRm9kdVdRQjdwWnNtdEMzS2JqNjZGN3dMQk11X1BEQXV5YXg4RW1yZTI1RHhXYUYwNHZvaGp2S2ZKYUNKdndOb3VoaU8xZnA4RzJwZWZR?oc=5",
+    "channel": "gn"
+   },
+   {
+    "date": "2026-12-01T23:38:57.543Z",
+    "title": "A trader just placed a $11K bet on a GPU compute futures contract trading on a US exchange by March 31, 2027 - Quiver Quantitative",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRXExZGdZLVVWb3NMVFlZb2c4QVNsZi1wV2NNcE85bHhxT2xSQVNnS0trRUcwZm5tUTQzR3FJOFlSeXA0UjFBdklyWkUxSlRTS2M0azU5bHlxaGVPX19wbDF2VEN5SXhZdmhUSjRLbWhNTTNKMHhwMENIcEphSHNXSjhUQlhERUllYTQyWTVYMHdjbld6NnZOOHJLS2JiVXVIQjRES0ZqSlhqaWZ2ZkxHVlkzY3lkRlZHVFhWdkRFLXhYdHZjb3lSd3Q1LXNKM2xoS0hKY09vcXlDLVpHRFE?oc=5",
     "channel": "gn"
    }
   ]
