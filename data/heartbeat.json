@@ -1,14 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-11-01T18:48:43.588Z",
-      "trigger": "schedule",
-      "overall": "ok",
-      "critical": 0,
-      "warn": 0,
-      "healed": []
-    },
-    {
       "at": "2026-11-02T08:48:00.556Z",
       "trigger": "schedule",
       "overall": "ok",
@@ -477,6 +469,14 @@
       "trigger": "schedule",
       "overall": "critical",
       "critical": 1,
+      "warn": 1,
+      "healed": []
+    },
+    {
+      "at": "2026-12-02T16:07:32.001Z",
+      "trigger": "workflow_dispatch",
+      "overall": "degraded",
+      "critical": 0,
       "warn": 1,
       "healed": []
     }
