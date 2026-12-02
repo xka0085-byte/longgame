@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-02T16:07:32.001Z",
+  "generated_at": "2026-12-02T23:46:40.776Z",
   "today": "2026-12-02",
-  "trigger": "workflow_dispatch",
+  "trigger": "schedule",
   "overall": "degraded",
   "signals": [
     {
@@ -17,7 +17,7 @@
     {
       "id": "gate-stale",
       "severity": "warn",
-      "detail": "最近一次 gate 通过是 2026-11-14T04:37:04Z（444 小时前，来源 actions-api），超过 8 天未复跑"
+      "detail": "最近一次 gate 通过是 2026-11-14T04:37:04Z（451 小时前，来源 actions-api），超过 8 天未复跑"
     }
   ],
   "lines": [
@@ -220,8 +220,8 @@
     "failed": [],
     "attempted": []
   },
-  "previous_heartbeat_at": "2026-12-01T18:32:04.976Z",
-  "silence_hours": 21.6,
+  "previous_heartbeat_at": "2026-12-02T16:07:32.001Z",
+  "silence_hours": 7.7,
   "gate": {
     "at": "2026-11-14T04:37:04Z",
     "passed": true,
