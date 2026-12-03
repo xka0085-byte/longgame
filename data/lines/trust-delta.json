@@ -2846,6 +2846,24 @@
     "channel": "hn",
     "query": "MCP server",
     "count": 5
+   },
+   {
+    "date": "2026-12-03T04:46:48.580Z",
+    "channel": "hn",
+    "query": "MCP registry",
+    "count": 2
+   },
+   {
+    "date": "2026-12-03T04:46:48.580Z",
+    "channel": "gn",
+    "query": "MCP server registry",
+    "count": 5
+   },
+   {
+    "date": "2026-12-03T04:46:48.580Z",
+    "channel": "hn",
+    "query": "MCP server",
+    "count": 5
    }
   ],
   "items": [
@@ -3487,6 +3505,33 @@
     "url": "https://github.com/bot2botlabs/mcp-ship-check/blob/main/docs/shelf-watch-4.md",
     "date": "2026-12-01T19:06:48Z",
     "foundAt": "2026-12-01T23:38:47.252Z"
+   },
+   {
+    "line": "trust-delta",
+    "channel": "hn",
+    "query": "MCP registry",
+    "title": "Show HN: MCP Station – daily checks of every remote server in the MCP Registry",
+    "url": "https://mcpstation.net/",
+    "date": "2026-12-02T06:23:39Z",
+    "foundAt": "2026-12-03T04:46:48.580Z"
+   },
+   {
+    "line": "trust-delta",
+    "channel": "hn",
+    "query": "MCP server",
+    "title": "Show HN: Vestigo – Windows MCP server for driver and application development",
+    "url": "https://github.com/nefarius/Vestigo",
+    "date": "2026-12-03T00:25:16Z",
+    "foundAt": "2026-12-03T04:46:48.580Z"
+   },
+   {
+    "line": "trust-delta",
+    "channel": "hn",
+    "query": "MCP server",
+    "title": "Show HN: Open-source governance gateway for MCP tool servers",
+    "url": "https://github.com/controlisai/recall-mcp-gateway",
+    "date": "2026-12-02T15:33:46Z",
+    "foundAt": "2026-12-03T04:46:48.580Z"
    }
   ],
   "alerts": [
@@ -3914,6 +3959,24 @@
     "date": "2026-12-01T23:38:47.252Z",
     "title": "Of 10 verified MCP server vulns, 3 were \"read-only\" modes the code didn't keep",
     "url": "https://github.com/bot2botlabs/mcp-ship-check/blob/main/docs/shelf-watch-4.md",
+    "channel": "hn"
+   },
+   {
+    "date": "2026-12-03T04:46:48.580Z",
+    "title": "Show HN: MCP Station – daily checks of every remote server in the MCP Registry",
+    "url": "https://mcpstation.net/",
+    "channel": "hn"
+   },
+   {
+    "date": "2026-12-03T04:46:48.580Z",
+    "title": "Show HN: Vestigo – Windows MCP server for driver and application development",
+    "url": "https://github.com/nefarius/Vestigo",
+    "channel": "hn"
+   },
+   {
+    "date": "2026-12-03T04:46:48.580Z",
+    "title": "Show HN: Open-source governance gateway for MCP tool servers",
+    "url": "https://github.com/controlisai/recall-mcp-gateway",
     "channel": "hn"
    }
   ]

@@ -863,6 +863,24 @@
     "channel": "hn",
     "query": "state AI law",
     "count": 5
+   },
+   {
+    "date": "2026-12-03T04:46:55.872Z",
+    "channel": "gn",
+    "query": "state AI law enforcement",
+    "count": 5
+   },
+   {
+    "date": "2026-12-03T04:46:55.872Z",
+    "channel": "gn",
+    "query": "Colorado AI Act",
+    "count": 5
+   },
+   {
+    "date": "2026-12-03T04:46:55.872Z",
+    "channel": "hn",
+    "query": "state AI law",
+    "count": 1
    }
   ],
   "items": [
@@ -973,6 +991,15 @@
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ1dfdXpHSERjRlhPM2lGUmpLazNxT0VVT2plSnJKbVJIdXluM2I3RWFXYkoyZ3dPdXdabmFFLVpMVHFvNGhRMkNqWU9PcG85dm5pVVg3Vzd2dnNteEFqSzBsaFQwa3BEVW9QdWFWY2czbTIxTWh2ZGlTNEhGdDFYWGI3R1JKVTV3RlgyLTZybUdBZUdVUlE?oc=5",
     "date": "Tue, 01 Dec 2026 15:30:00 GMT",
     "foundAt": "2026-12-01T23:39:00.238Z"
+   },
+   {
+    "line": "state-ai-laws",
+    "channel": "gn",
+    "query": "state AI law enforcement",
+    "title": "CDT’s Tom Bowman Submits Written Testimony to New York State Assembly on AI in Law Enforcement - Center for Democracy and Technology",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcXBkVmJ3aEVWbkVmWFVheG9oWmVLSTVMRVRiTVQyNWprbXZjNmk3N1dJbnlQdG4tcVJmLV9sZUFQZjNCTFJyVTV3ZkFhU2xkLV9aMlhDXzRkTDVtMGNubW9xOUhBeE5QcXVkS2txS2h5TWtXdkZpR0FCZkVjSEFycmtWZWNjbXpINHczZXVaWTVWV3BYZjZ3OGhfRm5TRmlVeEppXzc2a3ZRQVFyNzhZbWtEVEdRSTJRQ1Jz?oc=5",
+    "date": "Tue, 01 Dec 2026 20:50:22 GMT",
+    "foundAt": "2026-12-03T04:46:55.872Z"
    }
   ],
   "alerts": [
@@ -1046,6 +1073,12 @@
     "date": "2026-12-01T23:39:00.238Z",
     "title": "Law enforcement's use of AI debated at state Assembly hearing - Auburn Citizen",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ1dfdXpHSERjRlhPM2lGUmpLazNxT0VVT2plSnJKbVJIdXluM2I3RWFXYkoyZ3dPdXdabmFFLVpMVHFvNGhRMkNqWU9PcG85dm5pVVg3Vzd2dnNteEFqSzBsaFQwa3BEVW9QdWFWY2czbTIxTWh2ZGlTNEhGdDFYWGI3R1JKVTV3RlgyLTZybUdBZUdVUlE?oc=5",
+    "channel": "gn"
+   },
+   {
+    "date": "2026-12-03T04:46:55.872Z",
+    "title": "CDT’s Tom Bowman Submits Written Testimony to New York State Assembly on AI in Law Enforcement - Center for Democracy and Technology",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcXBkVmJ3aEVWbkVmWFVheG9oWmVLSTVMRVRiTVQyNWprbXZjNmk3N1dJbnlQdG4tcVJmLV9sZUFQZjNCTFJyVTV3ZkFhU2xkLV9aMlhDXzRkTDVtMGNubW9xOUhBeE5QcXVkS2txS2h5TWtXdkZpR0FCZkVjSEFycmtWZWNjbXpINHczZXVaWTVWV3BYZjZ3OGhfRm5TRmlVeEppXzc2a3ZRQVFyNzhZbWtEVEdRSTJRQ1Jz?oc=5",
     "channel": "gn"
    }
   ]

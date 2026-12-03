@@ -1421,7 +1421,43 @@
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ1dfdXpHSERjRlhPM2lGUmpLazNxT0VVT2plSnJKbVJIdXluM2I3RWFXYkoyZ3dPdXdabmFFLVpMVHFvNGhRMkNqWU9PcG85dm5pVVg3Vzd2dnNteEFqSzBsaFQwa3BEVW9QdWFWY2czbTIxTWh2ZGlTNEhGdDFYWGI3R1JKVTV3RlgyLTZybUdBZUdVUlE?oc=5",
    "type": "rule",
    "action": "更新该线参数，必要时出解读"
+  },
+  {
+   "date": "2026-12-03T04:46:58.218Z",
+   "line": "trust-delta",
+   "channel": "hn",
+   "title": "Show HN: MCP Station – daily checks of every remote server in the MCP Registry",
+   "url": "https://mcpstation.net/",
+   "type": "noise",
+   "action": "只记录"
+  },
+  {
+   "date": "2026-12-03T04:46:58.218Z",
+   "line": "trust-delta",
+   "channel": "hn",
+   "title": "Show HN: Vestigo – Windows MCP server for driver and application development",
+   "url": "https://github.com/nefarius/Vestigo",
+   "type": "noise",
+   "action": "只记录"
+  },
+  {
+   "date": "2026-12-03T04:46:58.218Z",
+   "line": "trust-delta",
+   "channel": "hn",
+   "title": "Show HN: Open-source governance gateway for MCP tool servers",
+   "url": "https://github.com/controlisai/recall-mcp-gateway",
+   "type": "noise",
+   "action": "只记录"
+  },
+  {
+   "date": "2026-12-03T04:46:58.218Z",
+   "line": "state-ai-laws",
+   "channel": "gn",
+   "title": "CDT’s Tom Bowman Submits Written Testimony to New York State Assembly on AI in Law Enforcement - Center for Democracy and Technology",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcXBkVmJ3aEVWbkVmWFVheG9oWmVLSTVMRVRiTVQyNWprbXZjNmk3N1dJbnlQdG4tcVJmLV9sZUFQZjNCTFJyVTV3ZkFhU2xkLV9aMlhDXzRkTDVtMGNubW9xOUhBeE5QcXVkS2txS2h5TWtXdkZpR0FCZkVjSEFycmtWZWNjbXpINHczZXVaWTVWV3BYZjZ3OGhfRm5TRmlVeEppXzc2a3ZRQVFyNzhZbWtEVEdRSTJRQ1Jz?oc=5",
+   "type": "rule",
+   "action": "更新该线参数，必要时出解读"
   }
  ],
- "updated": "2026-12-01T23:39:04.793Z"
+ "updated": "2026-12-03T04:46:58.218Z"
 }
