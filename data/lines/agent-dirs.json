@@ -1017,6 +1017,24 @@
     "channel": "gn",
     "query": "web bot auth agent identity",
     "count": 5
+   },
+   {
+    "date": "2026-12-04T05:49:14.677Z",
+    "channel": "hn",
+    "query": "web bot auth",
+    "count": 4
+   },
+   {
+    "date": "2026-12-04T05:49:14.677Z",
+    "channel": "gn",
+    "query": "agent payments protocol",
+    "count": 5
+   },
+   {
+    "date": "2026-12-04T05:49:14.677Z",
+    "channel": "gn",
+    "query": "web bot auth agent identity",
+    "count": 5
    }
   ],
   "items": [
@@ -1055,6 +1073,15 @@
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVm9jeDVDSGZoejNaRE5DUjZpMHVsNEhSSjVleTlRZ3pvN3ctRVVKREdKbVk5ZzBlcEZ2N3lCS1loTmJsSGJ4dFkwVGxkRDU3MVJuZGExY0IwcWRFTkk1MC1aNGlMQVZJWjBPMDY1c0JOanhjMUV6bXo0REpjM1FYM2R6Y1RKaFZ2emkzeEhrNDVXT2J1d2lpLTRUcl9tVm00T3pFSg?oc=5",
     "date": "Tue, 28 Apr 2026 07:00:00 GMT",
     "foundAt": "2026-11-03T12:41:52.219Z"
+   },
+   {
+    "line": "agent-dirs",
+    "channel": "gn",
+    "query": "agent payments protocol",
+    "title": "Exclusive: Mastercard launches protocol to let AI agents pay each other, send micropayments - Fortune",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZ3JHRTVCNVZKTDNuR1NlUDFjdGRwU1lWNndvZTFudmEtamhBOU5nRU9IWE5ZaDI2VjZBMmJhaUpLVmxYcGs0QVZPOXZ2U3dhX2c2eW5UbW9LRUEtNWNCUmt4YTVZMjB3RmdJakZoX2xFMGY0MW5obFZiMlNfYmlYeUN3amR4akVRSE43dDVNOA?oc=5",
+    "date": "Wed, 10 Jun 2026 07:00:00 GMT",
+    "foundAt": "2026-12-04T05:49:14.677Z"
    }
   ],
   "alerts": [
@@ -1080,6 +1107,12 @@
     "date": "2026-11-03T12:41:52.219Z",
     "title": "We’re donating Agent Payments Protocol to the FIDO Alliance to support the future of secure, agentic payments. - blog.google",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVm9jeDVDSGZoejNaRE5DUjZpMHVsNEhSSjVleTlRZ3pvN3ctRVVKREdKbVk5ZzBlcEZ2N3lCS1loTmJsSGJ4dFkwVGxkRDU3MVJuZGExY0IwcWRFTkk1MC1aNGlMQVZJWjBPMDY1c0JOanhjMUV6bXo0REpjM1FYM2R6Y1RKaFZ2emkzeEhrNDVXT2J1d2lpLTRUcl9tVm00T3pFSg?oc=5",
+    "channel": "gn"
+   },
+   {
+    "date": "2026-12-04T05:49:14.677Z",
+    "title": "Exclusive: Mastercard launches protocol to let AI agents pay each other, send micropayments - Fortune",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZ3JHRTVCNVZKTDNuR1NlUDFjdGRwU1lWNndvZTFudmEtamhBOU5nRU9IWE5ZaDI2VjZBMmJhaUpLVmxYcGs0QVZPOXZ2U3dhX2c2eW5UbW9LRUEtNWNCUmt4YTVZMjB3RmdJakZoX2xFMGY0MW5obFZiMlNfYmlYeUN3amR4akVRSE43dDVNOA?oc=5",
     "channel": "gn"
    }
   ]

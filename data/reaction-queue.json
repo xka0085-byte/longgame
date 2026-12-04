@@ -1457,7 +1457,61 @@
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcXBkVmJ3aEVWbkVmWFVheG9oWmVLSTVMRVRiTVQyNWprbXZjNmk3N1dJbnlQdG4tcVJmLV9sZUFQZjNCTFJyVTV3ZkFhU2xkLV9aMlhDXzRkTDVtMGNubW9xOUhBeE5QcXVkS2txS2h5TWtXdkZpR0FCZkVjSEFycmtWZWNjbXpINHczZXVaWTVWV3BYZjZ3OGhfRm5TRmlVeEppXzc2a3ZRQVFyNzhZbWtEVEdRSTJRQ1Jz?oc=5",
    "type": "rule",
    "action": "更新该线参数，必要时出解读"
+  },
+  {
+   "date": "2026-12-04T05:49:26.676Z",
+   "line": "agent-dirs",
+   "channel": "gn",
+   "title": "Exclusive: Mastercard launches protocol to let AI agents pay each other, send micropayments - Fortune",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZ3JHRTVCNVZKTDNuR1NlUDFjdGRwU1lWNndvZTFudmEtamhBOU5nRU9IWE5ZaDI2VjZBMmJhaUpLVmxYcGs0QVZPOXZ2U3dhX2c2eW5UbW9LRUEtNWNCUmt4YTVZMjB3RmdJakZoX2xFMGY0MW5obFZiMlNfYmlYeUN3amR4akVRSE43dDVNOA?oc=5",
+   "type": "noise",
+   "action": "只记录"
+  },
+  {
+   "date": "2026-12-04T05:49:26.676Z",
+   "line": "trust-delta",
+   "channel": "hn",
+   "title": "A submodule's .git/config could make mcp-server-git run a program",
+   "url": "https://yusefsyed.github.io/writing/mcp-server-git-submodule-config/",
+   "type": "noise",
+   "action": "只记录"
+  },
+  {
+   "date": "2026-12-04T05:49:26.676Z",
+   "line": "trust-delta",
+   "channel": "hn",
+   "title": "Show HN: Free MCP server for US property and city records",
+   "url": "https://github.com/L3R-AI/l3r-mcp",
+   "type": "noise",
+   "action": "只记录"
+  },
+  {
+   "date": "2026-12-04T05:49:26.676Z",
+   "line": "trust-delta",
+   "channel": "hn",
+   "title": "Show HN: MCP Master Tester – test MCP servers locally and in CI",
+   "url": "https://github.com/simplymanas/mcp-master-tester",
+   "type": "noise",
+   "action": "只记录"
+  },
+  {
+   "date": "2026-12-04T05:49:26.676Z",
+   "line": "triggers",
+   "channel": "gn",
+   "title": "Insurers need more claims data to underwrite AI agent risks - Digital Insurance",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcjU5alJiUXU1aW42dms4RUlYQXlQWkw1MkQ2Yi16SFhnZGNoLVZZekpJM25NNUU3VVpyM0g2RXZhZ3ppbVhFYTVjRWlaeUhIT3dYUHBWdkdzc1lMbHpieDFvRnB4TlB0bllVNElBVkVBSnZKSnpaWWtoOHVzUktLNy1XeTNXbUdublhtdDFn?oc=5",
+   "type": "noise",
+   "action": "只记录"
+  },
+  {
+   "date": "2026-12-04T05:49:26.676Z",
+   "line": "compute-futures",
+   "channel": "gn",
+   "title": "Compute Desk and Perpetuals launch GPU futures on EU-regulated exchange - StreetInsider",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNV01lYzdfbU13TUpKcWNJZ19JY0pxbXhmcTY3T3c0SkRJQUJfSDN5bW5MNnJmU2lZcTVBTVFkT3p6NlpBSG1ZSEkzcU9JaC1DSlliRmdfZU5DTmNTUlZwOVhoZDZ3eDJNVUhrRW1MWVJtTDljU0cwT3ljMzl0LUhQbnFLcU5XVmIxb2lYdUJ4RW9scFdic01xRDdFTmZsbWJVbWFHbno1ZVdiRmNjenR4ODhqb0xLOTEwWjhELWtMYUlKOTM5d09yQ3hn?oc=5",
+   "type": "noise",
+   "action": "只记录"
   }
  ],
- "updated": "2026-12-03T04:46:58.218Z"
+ "updated": "2026-12-04T05:49:26.676Z"
 }

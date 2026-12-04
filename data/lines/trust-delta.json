@@ -2864,6 +2864,24 @@
     "channel": "hn",
     "query": "MCP server",
     "count": 5
+   },
+   {
+    "date": "2026-12-04T05:49:15.922Z",
+    "channel": "hn",
+    "query": "MCP registry",
+    "count": 1
+   },
+   {
+    "date": "2026-12-04T05:49:15.922Z",
+    "channel": "gn",
+    "query": "MCP server registry",
+    "count": 5
+   },
+   {
+    "date": "2026-12-04T05:49:15.922Z",
+    "channel": "hn",
+    "query": "MCP server",
+    "count": 5
    }
   ],
   "items": [
@@ -3532,6 +3550,33 @@
     "url": "https://github.com/controlisai/recall-mcp-gateway",
     "date": "2026-12-02T15:33:46Z",
     "foundAt": "2026-12-03T04:46:48.580Z"
+   },
+   {
+    "line": "trust-delta",
+    "channel": "hn",
+    "query": "MCP server",
+    "title": "A submodule's .git/config could make mcp-server-git run a program",
+    "url": "https://yusefsyed.github.io/writing/mcp-server-git-submodule-config/",
+    "date": "2026-12-03T19:30:58Z",
+    "foundAt": "2026-12-04T05:49:15.922Z"
+   },
+   {
+    "line": "trust-delta",
+    "channel": "hn",
+    "query": "MCP server",
+    "title": "Show HN: Free MCP server for US property and city records",
+    "url": "https://github.com/L3R-AI/l3r-mcp",
+    "date": "2026-12-03T17:24:31Z",
+    "foundAt": "2026-12-04T05:49:15.922Z"
+   },
+   {
+    "line": "trust-delta",
+    "channel": "hn",
+    "query": "MCP server",
+    "title": "Show HN: MCP Master Tester – test MCP servers locally and in CI",
+    "url": "https://github.com/simplymanas/mcp-master-tester",
+    "date": "2026-12-03T15:36:14Z",
+    "foundAt": "2026-12-04T05:49:15.922Z"
    }
   ],
   "alerts": [
@@ -3977,6 +4022,24 @@
     "date": "2026-12-03T04:46:48.580Z",
     "title": "Show HN: Open-source governance gateway for MCP tool servers",
     "url": "https://github.com/controlisai/recall-mcp-gateway",
+    "channel": "hn"
+   },
+   {
+    "date": "2026-12-04T05:49:15.922Z",
+    "title": "A submodule's .git/config could make mcp-server-git run a program",
+    "url": "https://yusefsyed.github.io/writing/mcp-server-git-submodule-config/",
+    "channel": "hn"
+   },
+   {
+    "date": "2026-12-04T05:49:15.922Z",
+    "title": "Show HN: Free MCP server for US property and city records",
+    "url": "https://github.com/L3R-AI/l3r-mcp",
+    "channel": "hn"
+   },
+   {
+    "date": "2026-12-04T05:49:15.922Z",
+    "title": "Show HN: MCP Master Tester – test MCP servers locally and in CI",
+    "url": "https://github.com/simplymanas/mcp-master-tester",
     "channel": "hn"
    }
   ]

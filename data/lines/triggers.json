@@ -2211,6 +2211,54 @@
     "channel": "hn",
     "query": "Cloudflare Monetization Gateway",
     "count": 0
+   },
+   {
+    "date": "2026-12-04T05:49:19.227Z",
+    "channel": "fr",
+    "query": "compute derivatives",
+    "count": 0
+   },
+   {
+    "date": "2026-12-04T05:49:19.227Z",
+    "channel": "fr",
+    "query": "autonomous agent income",
+    "count": 0
+   },
+   {
+    "date": "2026-12-04T05:49:19.227Z",
+    "channel": "gn",
+    "query": "compute futures CFTC",
+    "count": 5
+   },
+   {
+    "date": "2026-12-04T05:49:19.227Z",
+    "channel": "gn",
+    "query": "agent insurance",
+    "count": 5
+   },
+   {
+    "date": "2026-12-04T05:49:19.227Z",
+    "channel": "gn",
+    "query": "AI personality rights bill",
+    "count": 5
+   },
+   {
+    "date": "2026-12-04T05:49:19.227Z",
+    "channel": "hn",
+    "query": "compute futures",
+    "count": 0
+   },
+   {
+    "date": "2026-12-04T05:49:19.227Z",
+    "channel": "hn",
+    "query": "agent insurance",
+    "count": 0
+   },
+   {
+    "date": "2026-12-04T05:49:19.227Z",
+    "channel": "hn",
+    "query": "Cloudflare Monetization Gateway",
+    "count": 0
    }
   ],
   "items": [
@@ -2618,6 +2666,15 @@
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOU5wOWVXLXpHZ2t1N2FfQ0JnLU0zMmtmRjhwaUV1cFdtX0drQnBibk9jc19Sa2p4N3R4cHN1Q0ozWktiMEFnUHRJenFqUXJTQTdWQWRoYmRSQXBnWlVBdlZCa21vckRVRXM1d3BQZEtsN1otb1hXMDZMd1YyU2dLckFGU3FWU0dmWFA0bktEY1RnMDNMRTFabThsUGg0Ulpmb1BFT1NEQndfeUpMckR6UEg4WjJ6b1BvTGwyWDZrc002bWtyMWNHRWp1Wjc?oc=5",
     "date": "Wed, 25 Nov 2026 17:02:07 GMT",
     "foundAt": "2026-11-29T14:02:15.801Z"
+   },
+   {
+    "line": "triggers",
+    "channel": "gn",
+    "query": "agent insurance",
+    "title": "Insurers need more claims data to underwrite AI agent risks - Digital Insurance",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcjU5alJiUXU1aW42dms4RUlYQXlQWkw1MkQ2Yi16SFhnZGNoLVZZekpJM25NNUU3VVpyM0g2RXZhZ3ppbVhFYTVjRWlaeUhIT3dYUHBWdkdzc1lMbHpieDFvRnB4TlB0bllVNElBVkVBSnZKSnpaWWtoOHVzUktLNy1XeTNXbUdublhtdDFn?oc=5",
+    "date": "Thu, 03 Dec 2026 11:00:00 GMT",
+    "foundAt": "2026-12-04T05:49:19.227Z"
    }
   ],
   "alerts": [
@@ -2889,6 +2946,12 @@
     "date": "2026-11-29T14:02:15.801Z",
     "title": "Grange Insurance cuts commercial quoting time in half for agents - Insurance Business",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOU5wOWVXLXpHZ2t1N2FfQ0JnLU0zMmtmRjhwaUV1cFdtX0drQnBibk9jc19Sa2p4N3R4cHN1Q0ozWktiMEFnUHRJenFqUXJTQTdWQWRoYmRSQXBnWlVBdlZCa21vckRVRXM1d3BQZEtsN1otb1hXMDZMd1YyU2dLckFGU3FWU0dmWFA0bktEY1RnMDNMRTFabThsUGg0Ulpmb1BFT1NEQndfeUpMckR6UEg4WjJ6b1BvTGwyWDZrc002bWtyMWNHRWp1Wjc?oc=5",
+    "channel": "gn"
+   },
+   {
+    "date": "2026-12-04T05:49:19.227Z",
+    "title": "Insurers need more claims data to underwrite AI agent risks - Digital Insurance",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcjU5alJiUXU1aW42dms4RUlYQXlQWkw1MkQ2Yi16SFhnZGNoLVZZekpJM25NNUU3VVpyM0g2RXZhZ3ppbVhFYTVjRWlaeUhIT3dYUHBWdkdzc1lMbHpieDFvRnB4TlB0bllVNElBVkVBSnZKSnpaWWtoOHVzUktLNy1XeTNXbUdublhtdDFn?oc=5",
     "channel": "gn"
    }
   ]

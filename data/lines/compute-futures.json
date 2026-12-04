@@ -1227,6 +1227,24 @@
     "channel": "hn",
     "query": "compute futures",
     "count": 2
+   },
+   {
+    "date": "2026-12-04T05:49:22.476Z",
+    "channel": "fr",
+    "query": "compute derivatives",
+    "count": 0
+   },
+   {
+    "date": "2026-12-04T05:49:22.476Z",
+    "channel": "gn",
+    "query": "compute futures exchange",
+    "count": 5
+   },
+   {
+    "date": "2026-12-04T05:49:22.476Z",
+    "channel": "hn",
+    "query": "compute futures",
+    "count": 0
    }
   ],
   "items": [
@@ -1247,6 +1265,15 @@
     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRXExZGdZLVVWb3NMVFlZb2c4QVNsZi1wV2NNcE85bHhxT2xSQVNnS0trRUcwZm5tUTQzR3FJOFlSeXA0UjFBdklyWkUxSlRTS2M0azU5bHlxaGVPX19wbDF2VEN5SXhZdmhUSjRLbWhNTTNKMHhwMENIcEphSHNXSjhUQlhERUllYTQyWTVYMHdjbld6NnZOOHJLS2JiVXVIQjRES0ZqSlhqaWZ2ZkxHVlkzY3lkRlZHVFhWdkRFLXhYdHZjb3lSd3Q1LXNKM2xoS0hKY09vcXlDLVpHRFE?oc=5",
     "date": "Tue, 01 Dec 2026 16:00:00 GMT",
     "foundAt": "2026-12-01T23:38:57.543Z"
+   },
+   {
+    "line": "compute-futures",
+    "channel": "gn",
+    "query": "compute futures exchange",
+    "title": "Compute Desk and Perpetuals launch GPU futures on EU-regulated exchange - StreetInsider",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNV01lYzdfbU13TUpKcWNJZ19JY0pxbXhmcTY3T3c0SkRJQUJfSDN5bW5MNnJmU2lZcTVBTVFkT3p6NlpBSG1ZSEkzcU9JaC1DSlliRmdfZU5DTmNTUlZwOVhoZDZ3eDJNVUhrRW1MWVJtTDljU0cwT3ljMzl0LUhQbnFLcU5XVmIxb2lYdUJ4RW9scFdic01xRDdFTmZsbWJVbWFHbno1ZVdiRmNjenR4ODhqb0xLOTEwWjhELWtMYUlKOTM5d09yQ3hn?oc=5",
+    "date": "Thu, 03 Dec 2026 20:31:45 GMT",
+    "foundAt": "2026-12-04T05:49:22.476Z"
    }
   ],
   "alerts": [
@@ -1260,6 +1287,12 @@
     "date": "2026-12-01T23:38:57.543Z",
     "title": "A trader just placed a $11K bet on a GPU compute futures contract trading on a US exchange by March 31, 2027 - Quiver Quantitative",
     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRXExZGdZLVVWb3NMVFlZb2c4QVNsZi1wV2NNcE85bHhxT2xSQVNnS0trRUcwZm5tUTQzR3FJOFlSeXA0UjFBdklyWkUxSlRTS2M0azU5bHlxaGVPX19wbDF2VEN5SXhZdmhUSjRLbWhNTTNKMHhwMENIcEphSHNXSjhUQlhERUllYTQyWTVYMHdjbld6NnZOOHJLS2JiVXVIQjRES0ZqSlhqaWZ2ZkxHVlkzY3lkRlZHVFhWdkRFLXhYdHZjb3lSd3Q1LXNKM2xoS0hKY09vcXlDLVpHRFE?oc=5",
+    "channel": "gn"
+   },
+   {
+    "date": "2026-12-04T05:49:22.476Z",
+    "title": "Compute Desk and Perpetuals launch GPU futures on EU-regulated exchange - StreetInsider",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNV01lYzdfbU13TUpKcWNJZ19JY0pxbXhmcTY3T3c0SkRJQUJfSDN5bW5MNnJmU2lZcTVBTVFkT3p6NlpBSG1ZSEkzcU9JaC1DSlliRmdfZU5DTmNTUlZwOVhoZDZ3eDJNVUhrRW1MWVJtTDljU0cwT3ljMzl0LUhQbnFLcU5XVmIxb2lYdUJ4RW9scFdic01xRDdFTmZsbWJVbWFHbno1ZVdiRmNjenR4ODhqb0xLOTEwWjhELWtMYUlKOTM5d09yQ3hn?oc=5",
     "channel": "gn"
    }
   ]
