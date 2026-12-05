@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-05T09:36:10.332Z",
+  "generated_at": "2026-12-05T09:37:52.009Z",
   "today": "2026-12-05",
   "trigger": "workflow_dispatch",
-  "overall": "critical",
+  "overall": "ok",
   "signals": [
     {
       "id": "line-degraded:triggers",
@@ -13,11 +13,6 @@
       "id": "line-degraded:compute-futures",
       "severity": "info",
       "detail": "compute-futures 最近一轮有 1 个页面不可用（按容错档放行，已记事件）"
-    },
-    {
-      "id": "schedule-silence",
-      "severity": "critical",
-      "detail": "上次心跳在 2026-12-04T02:48:23.038Z，已静默 30.8 小时（阈值 30h）——说明 cron 触发链路断了，不只是某条数据线的问题"
     }
   ],
   "lines": [
@@ -220,8 +215,8 @@
     "failed": [],
     "attempted": []
   },
-  "previous_heartbeat_at": "2026-12-04T02:48:23.038Z",
-  "silence_hours": 30.8,
+  "previous_heartbeat_at": "2026-12-05T09:36:10.332Z",
+  "silence_hours": 0,
   "gate": {
     "at": "2026-12-05T04:17:11Z",
     "passed": true,
