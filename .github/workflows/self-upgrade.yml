@@ -1,6 +1,6 @@
 name: self-upgrade
 
-# 每周一次（外加手动）：按真实采集证据，对自己的运行策略做有限升级。
+# 手动触发（原每周一次，2026-12-04 起停用定时）：按真实采集证据，对自己的运行策略做有限升级。
 #
 # 允许的范围（脚本内白名单，不接受外部输入）：
 #   - portfolio.json 中某页 tolerate 标记（连续 ≥3 轮不可用、近 20 轮零成功、状态码属反爬集合）
@@ -9,9 +9,7 @@ name: self-upgrade
 # 每次变更都先跑 verify + contracts，不过就原样回滚，并在 data/self-upgrade-log.jsonl 留痕。
 
 on:
-  schedule:
-    - cron: "30 4 * * 1"   # UTC 周一 04:30 = 北京 12:30
-    - cron: "30 12 * * 4"  # UTC 周四 12:30 兜底（schedule 会丢，冗余一份）
+  # schedule(定时)已停用 2026-12-04：项目转归档，仅保留手动/事件触发
   workflow_dispatch:
     inputs:
       dry_run:

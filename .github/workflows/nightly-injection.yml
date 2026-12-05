@@ -2,8 +2,7 @@ name: nightly-injection
 # 每晚在沙箱副本里跑完整故障注入，把结果提交为 docs/assurance/fault-injection.md。
 # 不使用 continue-on-error：注入未全部拦截即 job 失败，失败记录同样写入并提交。
 on:
-  schedule:
-    - cron: "0 18 * * *"   # 02:00 Asia/Shanghai
+  # schedule(定时)已停用 2026-12-04：项目转归档，仅保留手动/事件触发
   workflow_dispatch:
   push:
     branches: [master]

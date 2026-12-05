@@ -2,8 +2,7 @@ name: daily-collect
 # 只在 portfolio.json 中带 window_until 的线（当前只有 sb253-docket）的窗口内实际采集；
 # 窗口外 collect-daily 全部跳过，等同空跑。weekly 在窗口内会跳过该线，避免重复采集。
 on:
-  schedule:
-    - cron: "0 4 * * *"
+  # schedule(定时)已停用 2026-12-04：项目转归档，仅保留手动/事件触发
   workflow_dispatch:
 permissions:
   contents: write

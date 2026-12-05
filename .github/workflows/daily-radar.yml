@@ -1,7 +1,6 @@
 name: daily-radar
 on:
-  schedule:
-    - cron: "0 5 * * *"
+  # schedule(定时)已停用 2026-12-04：项目转归档，仅保留手动/事件触发
   workflow_dispatch:
 permissions:
   contents: write

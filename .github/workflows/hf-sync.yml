@@ -6,8 +6,7 @@ name: hf-sync
 # Deliberately daily only: this job produces no data, it only copies what the
 # collection jobs already wrote.
 on:
-  schedule:
-    - cron: "30 6 * * *"
+  # schedule(定时)已停用 2026-12-04：项目转归档，仅保留手动/事件触发
   workflow_dispatch:
     inputs:
       force_card:
