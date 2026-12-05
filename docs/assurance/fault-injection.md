@@ -1,6 +1,6 @@
 # 故障注入 nightly
 
-生成 2026-12-05T00:49:25.379Z，commit `cf3f4d4e7058`，运行链接 https://github.com/xka0085-byte/longgame/actions/runs/47457092747。
+生成 2026-12-05T04:17:20.821Z，commit `fb38cee09e1f`，运行链接 https://github.com/xka0085-byte/longgame/actions/runs/47477801846。
 
 - 全部故障被拦截：是
 - 真实 data/lines 未变：是
