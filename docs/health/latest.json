@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-04T02:48:23.038Z",
-  "today": "2026-12-04",
-  "trigger": "schedule",
-  "overall": "degraded",
+  "generated_at": "2026-12-05T09:36:10.332Z",
+  "today": "2026-12-05",
+  "trigger": "workflow_dispatch",
+  "overall": "critical",
   "signals": [
     {
       "id": "line-degraded:triggers",
@@ -15,9 +15,9 @@
       "detail": "compute-futures 最近一轮有 1 个页面不可用（按容错档放行，已记事件）"
     },
     {
-      "id": "gate-stale",
-      "severity": "warn",
-      "detail": "最近一次 gate 通过是 2026-11-14T04:37:04Z（478 小时前，来源 actions-api），超过 8 天未复跑"
+      "id": "schedule-silence",
+      "severity": "critical",
+      "detail": "上次心跳在 2026-12-04T02:48:23.038Z，已静默 30.8 小时（阈值 30h）——说明 cron 触发链路断了，不只是某条数据线的问题"
     }
   ],
   "lines": [
@@ -66,7 +66,7 @@
       "status": "active",
       "cadence": "weekly",
       "last_collect": "2026-11-30",
-      "gap_days": 4,
+      "gap_days": 5,
       "limit_days": 8,
       "consecutive_failed_rounds": 0,
       "last_round": null,
@@ -80,7 +80,7 @@
       "status": "active",
       "cadence": "weekly",
       "last_collect": "2026-11-30",
-      "gap_days": 4,
+      "gap_days": 5,
       "limit_days": 8,
       "consecutive_failed_rounds": 0,
       "last_round": null,
@@ -94,7 +94,7 @@
       "status": "active",
       "cadence": "weekly",
       "last_collect": "2026-11-30",
-      "gap_days": 4,
+      "gap_days": 5,
       "limit_days": 8,
       "consecutive_failed_rounds": 0,
       "last_round": "ok",
@@ -108,7 +108,7 @@
       "status": "active",
       "cadence": "weekly",
       "last_collect": "2026-11-30",
-      "gap_days": 4,
+      "gap_days": 5,
       "limit_days": 8,
       "consecutive_failed_rounds": 0,
       "last_round": null,
@@ -122,7 +122,7 @@
       "status": "auto-wait",
       "cadence": "monthly",
       "last_collect": "2026-11-08",
-      "gap_days": 26,
+      "gap_days": 27,
       "limit_days": 34,
       "consecutive_failed_rounds": 0,
       "last_round": null,
@@ -136,7 +136,7 @@
       "status": "active",
       "cadence": "monthly",
       "last_collect": "2026-11-08",
-      "gap_days": 26,
+      "gap_days": 27,
       "limit_days": 34,
       "consecutive_failed_rounds": 0,
       "last_round": "partial",
@@ -150,7 +150,7 @@
       "status": "active",
       "cadence": "monthly",
       "last_collect": "2026-11-08",
-      "gap_days": 26,
+      "gap_days": 27,
       "limit_days": 34,
       "consecutive_failed_rounds": 0,
       "last_round": null,
@@ -164,7 +164,7 @@
       "status": "active",
       "cadence": "weekly",
       "last_collect": "2026-11-30",
-      "gap_days": 4,
+      "gap_days": 5,
       "limit_days": 8,
       "consecutive_failed_rounds": 0,
       "last_round": "partial",
@@ -178,7 +178,7 @@
       "status": "active",
       "cadence": "weekly",
       "last_collect": "2026-11-30",
-      "gap_days": 4,
+      "gap_days": 5,
       "limit_days": 8,
       "consecutive_failed_rounds": 0,
       "last_round": null,
@@ -192,7 +192,7 @@
       "status": "active",
       "cadence": "weekly",
       "last_collect": "2026-11-30",
-      "gap_days": 4,
+      "gap_days": 5,
       "limit_days": 8,
       "consecutive_failed_rounds": 0,
       "last_round": null,
@@ -206,7 +206,7 @@
       "status": "active",
       "cadence": "monthly",
       "last_collect": "2026-11-08",
-      "gap_days": 26,
+      "gap_days": 27,
       "limit_days": 34,
       "consecutive_failed_rounds": 0,
       "last_round": null,
@@ -220,13 +220,13 @@
     "failed": [],
     "attempted": []
   },
-  "previous_heartbeat_at": "2026-12-02T23:46:40.776Z",
-  "silence_hours": 27,
+  "previous_heartbeat_at": "2026-12-04T02:48:23.038Z",
+  "silence_hours": 30.8,
   "gate": {
-    "at": "2026-11-14T04:37:04Z",
+    "at": "2026-12-05T04:17:11Z",
     "passed": true,
     "source": "actions-api",
-    "url": "https://github.com/xka0085-byte/longgame/actions/runs/43557529850"
+    "url": "https://github.com/xka0085-byte/longgame/actions/runs/47477801813"
   },
   "thresholds": {
     "weeklyGraceDays": 1,
